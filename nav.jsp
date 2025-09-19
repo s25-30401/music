@@ -72,7 +72,8 @@ nav a.active {
             <a href="insert.jsp">앨범 등록</a>
             <a href="albumList" class="active">앨범 목록</a>
             <a href="search.jsp">앨범 검색</a> <!-- 🔥 새로 추가된 부분 -->
-		
+		<a href="chart.jsp">Top5 차트</a>
+
             <div class="right">Ready</div>
         </div>
     </nav>
